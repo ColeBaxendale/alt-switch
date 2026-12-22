@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy | Alt Switch</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./">Alt Switch</a>
+  <nav><a href="./#safe">Security</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="lead">Last updated December 22, 2026.</p>
+
+  <h2>What Alt Switch stores</h2>
+  <p>Alt Switch stores the following on your own PC, in <code>%LOCALAPPDATA%\AltSwitch</code>, and nowhere else:</p>
+  <ul>
+    <li>An encrypted copy of Riot Client's "Stay signed in" session file for each account you add.</li>
+    <li>Each account's Riot ID, rank, level and profile icon number, so the list can be shown.</li>
+  </ul>
+  <p>Alt Switch never asks for, reads or stores your Riot password. We run no account system and keep no database of users.</p>
+
+  <h2>What is sent over the internet</h2>
+  <ul>
+    <li><strong>Rank lookups.</strong> The public Riot ID (Name#TAG) of each saved account is sent to Riot Games' official API to fetch its rank. In the published version this goes through an Alt Switch server that adds the API key and passes the request on. That server does not store Riot IDs.</li>
+    <li><strong>Images.</strong> Profile icons are downloaded from CommunityDragon, a public image host for League assets.</li>
+    <li><strong>Ads.</strong> See below.</li>
+  </ul>
+  <p>Session files and anything that could sign in to your account are never sent anywhere.</p>
+
+  <h2>Overwolf and advertising</h2>
+  <p>Alt Switch runs on the Overwolf platform and shows ads served by Overwolf inside its window. Overwolf, and its advertising partners, may collect and process data about your device and usage to deliver and measure ads, as described in the <a href="https://www.overwolf.com/legal/privacy/">Overwolf Privacy Policy</a>. Where the law requires it, Overwolf's consent tool asks for your choice before personalized ads are shown.</p>
+
+  <h2>Deleting your data</h2>
+  <p>Press the × next to an account to delete its saved session from your PC. Uninstalling the app and deleting the <code>%LOCALAPPDATA%\AltSwitch</code> folder removes everything Alt Switch stored.</p>
+
+  <h2>Children</h2>
+  <p>Alt Switch is for people old enough to hold a Riot account under Riot's terms.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the date above changes with it. Questions: open an issue on <a href="https://github.com/ColeBaxendale/alt-switch/issues">GitHub</a>.</p>
+</main>
+<footer>
+  <p>Alt Switch isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+</footer>
+</body>
+</html>

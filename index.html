@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alt Switch: one-click account switching for League and TFT</title>
+<meta name="description" content="Alt Switch shows all your League of Legends and TFT accounts with their ranks and switches between them in one click. It never sees your password.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./">Alt Switch</a>
+  <nav><a href="#safe">Security</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main>
+  <h1>Switch League and TFT accounts in one click</h1>
+  <p class="lead">Alt Switch lists your own Riot accounts with each one's current rank. Pick League or TFT next to an account and it signs you in and opens the game. No typing, no logging out by hand.</p>
+  <span class="status"><b>In review</b> for the Overwolf app store. Windows only. Free.</span>
+
+  <img class="shot" src="app.png" width="600" height="372" alt="The Alt Switch window: a list of accounts, each with its League rank and TFT rank on a button that opens that game.">
+  <p class="cap">Sample accounts shown.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Shows every account you've added on one screen, with League and TFT rank, level and profile picture.</li>
+    <li>Switches Riot Client to the account you pick and opens League or TFT.</li>
+    <li>Won't switch while you're in queue, champ select or a match.</li>
+    <li>Adding an account is signing in to it once, on Riot's own sign-in screen, with "Stay signed in" ticked.</li>
+  </ul>
+  <p>It is a desktop window only. It has no in-game overlay, reads nothing from a match, automates no gameplay and gives no in-game advantage.</p>
+
+  <h2 id="safe">How your accounts are kept safe</h2>
+  <p>An app that touches sign-ins should say exactly what it does. This is all of it.</p>
+
+  <h3>Alt Switch never sees your password</h3>
+  <p>You sign in on Riot's own sign-in screen. Alt Switch has no password box, doesn't read what you type there, and stores no passwords.</p>
+
+  <h3>What it saves instead</h3>
+  <p>When you tick "Stay signed in", Riot Client writes a sign-in file on your PC so it can skip the password next time. Alt Switch keeps one copy of that file per account and puts the right one back when you switch.</p>
+
+  <h3>Where it's saved</h3>
+  <p>Only on your PC, in <code>%LOCALAPPDATA%\AltSwitch</code>. Each copy is encrypted by Windows (DPAPI) and can only be opened by your Windows user on that computer. Copying the folder to another PC, or to another Windows user, gives nothing usable.</p>
+
+  <h3>What leaves your PC</h3>
+  <p>Your sign-in files never leave it. To show ranks, the app looks up each account's Riot ID (the public Name#TAG) through Riot's official API. Profile pictures and ads load from the internet like on any website.</p>
+
+  <h3>Removing an account</h3>
+  <p>Press the × next to an account and its saved sign-in is deleted from your PC. Changing that account's password on Riot's website also makes any saved copy useless.</p>
+
+  <h3>One thing to know</h3>
+  <p>Anyone who can use your Windows account can open Riot Client as you. That is already true of Riot's own "Stay signed in", and Alt Switch doesn't change it. On a shared PC, lock Windows when you step away.</p>
+
+  <h2>Questions or problems</h2>
+  <p>Open an issue on <a href="https://github.com/ColeBaxendale/alt-switch/issues">GitHub</a>.</p>
+</main>
+<footer>
+  <p>Alt Switch isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+  <p><a href="privacy.html">Privacy policy</a></p>
+</footer>
+</body>
+</html>
